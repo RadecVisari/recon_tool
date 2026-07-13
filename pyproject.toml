@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recon-framework"
+version = "0.1.0"
+description = "Professional modular reconnaissance framework"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Radec" }
+]
+dependencies = [
+    "PyYAML>=6.0.2",
+    "rich>=13.9.4",
+    "pydantic>=2.10.6",
+    "typing_extensions>=4.12.2"
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
